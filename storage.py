@@ -1,0 +1,1 @@
+Optimized query for InfluxDB
